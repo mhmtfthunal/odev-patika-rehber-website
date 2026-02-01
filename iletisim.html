@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - İstGuide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">İstGuide.</a>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkinda.html">Hakkında</a></li>
+                <li><a href="servisler.html">Hizmetler</a></li>
+                <li><a href="iletisim.html" class="active">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="section-title">Bizimle İletişime Geçin</h1>
+        
+        <div class="contact-form">
+            <div style="margin-bottom: 2rem;">
+                <h3>Ofisimiz</h3>
+                <p>📍 İstiklal Caddesi No:123, Beyoğlu / İstanbul</p>
+                <p>📞 +90 (212) 555 00 00</p>
+                <p>✉️ info@istguide.com</p>
+            </div>
+
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Ad Soyad</label>
+                    <input type="text" id="name" name="name" placeholder="Adınız..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-posta</label>
+                    <input type="email" id="email" name="email" placeholder="E-posta adresiniz..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Mesaj</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Mesajınız..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Gönder</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 İstGuide - İstanbul Gezi Rehberi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
